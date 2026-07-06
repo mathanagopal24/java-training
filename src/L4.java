@@ -1,5 +1,5 @@
 import java.util.Scanner;
-class traffic{
+class traffijc{
 public static void main(String[] args){
 int n = 29, i;
 for (i = 2; i <= Math.sqrt(n); i++)
