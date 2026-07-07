@@ -9,7 +9,7 @@ class countChar {
         String alpa = "qwertyuiopasdfghjklxcvbnmz";
         char[] aplaa = alpa.toCharArray();
         for (int z = 0; z < aplaa.length; z++) {
-            if (alpa.contains(aplaa[z].toString())) {
+            if (alpa.contains(aplaa.toString())) {
                 count++;
             }
         }
