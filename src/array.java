@@ -1,7 +1,7 @@
 package Day_15;
  class MultiThreading {
 
-     public static void main(String[] args) {\
+     public static void main(String[] args) {
          Waiter w1 = new Waiter();
          w1.start();
 
